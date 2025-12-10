@@ -32,7 +32,7 @@ export default function Header() {
         <>
             {/* ✅ Mobile Navbar */}
             <nav className={`navbar navbar-dark navbar-animated position-fixed top-0 w-100 navbar navbar-expand-lg bg-white d-md-none shadow-sm ${isVisible ? "navbar-visible bg-white shadow-sm" : "navbar-hidden"
-                }`}  style={{ zIndex: 999, backgroundColor: "#1e291d !important" }}>
+                }`} style={{ zIndex: 999, backgroundColor: "#1e291d !important" }}>
                 <div className="container-fluid">
                     <Link href="https://binaryrealty.in/" target='_blank' className="navbar-brand ps-3">
                         <Image
